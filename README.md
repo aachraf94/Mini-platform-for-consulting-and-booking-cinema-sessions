@@ -1,5 +1,8 @@
 # Mini-platform-for-consulting-and-booking-cinema-sessions
 
+![Java](https://img.shields.io/badge/Java-ED8B00?logo=openjdk&logoColor=white)
+[![License: MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
+
 Mini platform for consulting and booking cinema sessions
 
 Details:
@@ -21,3 +24,20 @@ séances de films, une réduction de 5% est offerte sur le prix du billet.
    trois salles, chacune projetant un film durant deux séances, une en début d’après-midi et l’autre en début de
    soirée.
 3. Testez la fonctionnalité de réservation pour un client ordinaire et un client fidèle ayant assisté à 30 séances.
+
+## Usage
+
+```bash
+javac -encoding UTF-8 -d out src/*.java
+java -cp out Main
+```
+
+| Class | Role |
+|---|---|
+| `Site` | Entry point of the platform |
+| `Cinema`, `Salle`, `Seance`, `Film` | Cinema, rooms, sessions and movies |
+| `Clien` | Regular and loyal customers |
+
+## License
+
+[MIT](LICENSE) © [Achraf Abdelkebir](https://github.com/aachraf94)
